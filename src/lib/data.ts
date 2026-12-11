@@ -852,6 +852,79 @@ export const eventsData = [
   },
 ];
 
+export const attendanceData = [
+  {
+    id: 1,
+    student: "John Doe",
+    lesson: "Social Studies",
+    present: true,
+    date: "2026-11-02",
+  },
+  {
+    id: 2,
+    student: "Jane Doe",
+    lesson: "Music",
+    present: true,
+    date: "2026-11-02",
+  },
+  {
+    id: 3,
+    student: "Mike Geller",
+    lesson: "Music",
+    present: false,
+    date: "2026-11-02",
+  },
+  {
+    id: 4,
+    student: "Jay French",
+    lesson: "Music",
+    present: true,
+    date: "2026-11-03",
+  },
+  {
+    id: 5,
+    student: "Jane Smith",
+    lesson: "Music",
+    present: false,
+    date: "2026-11-03",
+  },
+  {
+    id: 6,
+    student: "Anna Santiago",
+    lesson: "Music",
+    present: true,
+    date: "2026-11-03",
+  },
+  {
+    id: 7,
+    student: "Allen Black",
+    lesson: "Music",
+    present: true,
+    date: "2026-11-04",
+  },
+  {
+    id: 8,
+    student: "Ophelia Castro",
+    lesson: "Music",
+    present: false,
+    date: "2026-11-04",
+  },
+  {
+    id: 9,
+    student: "Derek Briggs",
+    lesson: "Music",
+    present: true,
+    date: "2026-11-04",
+  },
+  {
+    id: 10,
+    student: "John Glover",
+    lesson: "Music",
+    present: true,
+    date: "2026-11-04",
+  },
+];
+
 export const announcementsData = [
   {
     id: 1,
@@ -921,8 +994,8 @@ export const calendarEvents = [
   {
     title: "Math",
     allDay: false,
-    start: new Date(2024, 7, 12, 8, 0),
-    end: new Date(2024, 7, 12, 8, 45),
+    start: new Date(2026, 10, 2, 8, 0),
+    end: new Date(2026, 10, 2, 8, 45),
   },
   {
     title: "English",
